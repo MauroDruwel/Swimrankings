@@ -209,7 +209,6 @@ For new features, please provide:
 - [ ] Code is linted (`python -m flake8 swimrankings/ tests/`)
 - [ ] Type checking passes (`python -m mypy swimrankings/ --ignore-missing-imports`)
 - [ ] Documentation is updated
-- [ ] CHANGELOG.md is updated (if applicable)
 - [ ] Backward compatibility is maintained
 
 ## Areas for Contribution
@@ -267,12 +266,11 @@ For new features, please provide:
 
 ## Release Process
 
-1. **Update version** in `setup.py` and `pyproject.toml`
-2. **Update CHANGELOG.md** with new features and fixes
-3. **Run full test suite** on multiple Python versions
-4. **Create release tag**: `git tag v<version>` (e.g. `v0.3.0`)
-5. **Build package**: `python -m build`
-6. **Upload to PyPI**: `twine upload dist/*`
+1. **Update version** in `setup.py`, `setup.cfg`, and `pyproject.toml` (keep them in sync)
+2. **Run full test suite** on multiple Python versions
+3. **Create release tag**: `git tag v<version>` (e.g. `v0.3.0`)
+4. **Build package**: `python -m build`
+5. **Upload to PyPI**: `twine upload dist/*`
 
 ## Community Guidelines
 
@@ -293,8 +291,7 @@ For new features, please provide:
 
 Contributors will be recognized in:
 - README.md contributors section
-- CHANGELOG.md for significant contributions
-- GitHub releases notes
+- GitHub release notes
 
 ## Getting Help
 
